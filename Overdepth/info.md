@@ -31,7 +31,7 @@
       - ルーンフォーク／女／3
   - りありす
     - [スピカ](https://trpg.x0.to/ytsheet2/sw2.5/?id=DQHWez)
-      - [チェンジリング](<https://github.com/kaiser-chix/trpg-memo/blob/main/TheLight%E2%80%99sName/species.md>)／女／5
+      - [チェンジリング](<https://github.com/kaiser-chix/trpg-memo/blob/main/TheLight%E2%80%99sName/species.md>)／男／5
 
 # ◆ 開催場所
 - [ココフォリア](https://ccfolia.com/rooms/TmZ80l6dZ)
